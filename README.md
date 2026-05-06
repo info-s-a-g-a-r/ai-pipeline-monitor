@@ -49,6 +49,8 @@ python3 main.py
 
 ## 📸 Screenshots
 _(Add screenshot of email alert here)_
+<img width="1425" height="592" alt="image" src="https://github.com/user-attachments/assets/6653214e-c6c5-4fc2-9e60-0d476dfb3140" />
+
 
 ## 👨‍💻 Author
 **Sagar** - Cloud DevOps Engineer
